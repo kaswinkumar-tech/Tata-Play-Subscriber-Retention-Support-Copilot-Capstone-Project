@@ -13,7 +13,7 @@ def call_llm(messages, temperature=0.0, max_tokens=250):
         "Content-Type": "application/json"
     }
     payload = {
-        "model": "ONNXMiniLM_L6_V2",
+        "model": "openai/gpt-4o-mini",
         "messages": messages,
         "temperature": temperature,
         "max_tokens": max_tokens
